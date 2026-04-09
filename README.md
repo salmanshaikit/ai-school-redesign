@@ -1,77 +1,20 @@
-# AI Ready School – Homepage Redesign
+AI Ready School – Homepage Redesign
 
-## 🚀 Live Demo
+Live Demo
 
-(Add your Vercel link here)
+https://ai-school-redesign-umber.vercel.app/
 
-## 📂 GitHub Repository
+GitHub Repository
 
-(Add your GitHub repo link here)
+(Add your GitHub link here)
 
----
 
-## 🧠 Audit Findings
+While reviewing the existing website, I noticed that the navigation felt slightly crowded and did not clearly guide the user toward a primary action, the hero section lacked a strong and immediate value proposition, and the product offerings were not easy to understand at a glance due to the way they were presented. Based on this, I focused on simplifying the navigation by introducing a clear “Book Demo” call-to-action, redesigning the hero section to communicate the purpose of the platform more clearly, and restructuring the product section into clean, easy-to-scan cards. I also worked on improving spacing, alignment, and overall readability to create a more structured and user-friendly experience. The project is built using React and Tailwind CSS, with a responsive layout that works well across both desktop and mobile devices. Given more time, I would enhance the design further by adding testimonials and trust signals, improving visual polish with animations and interactions, and extending the redesign to cover the full homepage along with better accessibility considerations.
 
-1. **Navigation lacks clarity**
 
-   * Too many options without hierarchy
-   * No strong primary call-to-action
+Running Locally
 
-2. **Weak hero section**
-
-   * Value proposition is unclear
-   * Too much text and low readability
-
-3. **Unclear product structure**
-
-   * Multiple products (Cypher, Morpheus, Zion, etc.) are not easily understandable
-   * No quick overview or differentiation
-
-4. **Poor visual hierarchy**
-
-   * Content sections feel dense and hard to scan
-
-5. **Lack of trust signals**
-
-   * Missing strong testimonials or social proof
-
----
-
-## 🎯 What I Focused On
-
-* Simplified **navigation bar** with a clear CTA ("Book Demo")
-* Designed a strong **hero section** with clear messaging and actions
-* Structured the **product section** using clean cards for better understanding
-* Improved spacing, typography, and layout for better readability
-
----
-
-## 🛠️ Tech Stack
-
-* React.js
-* Tailwind CSS
-
----
-
-## 📱 Responsiveness
-
-* Fully responsive layout
-* Works on both mobile and desktop screens
-
----
-
-## 🔮 What I Would Improve Next
-
-* Add testimonials and school logos for trust building
-* Include animations and micro-interactions
-* Expand full homepage redesign with additional sections
-* Improve accessibility (ARIA, contrast, etc.)
-
----
-
-## ⚡ How to Run Locally
-
-```bash
+bash
 npm install
 npm start
-```
+
